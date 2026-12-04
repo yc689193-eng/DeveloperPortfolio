@@ -8,10 +8,10 @@
 | CPU Model | Your CPU model |
 | CPU Cores | Your CPU cores |
 | Total RAM | Your total RAM |
-| Available RAM | Your available RAM |
-| Storage | Your storage size |
-| Storage Type | SSD / HDD |
-| Operating System | Your OS |
+| Available RAM | 8 GB |
+| Storage | 477 GB |
+| Storage Type | SSD |
+| Operating System | WINDOWS |
 | Kernel Version | Your kernel version |
 
 ## Binary Number Representation
